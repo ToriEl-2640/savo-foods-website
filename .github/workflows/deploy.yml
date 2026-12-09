@@ -28,6 +28,8 @@ jobs:
           BASE_PATH: /${{ github.event.repository.name }}
       - name: Check links
         run: node scripts/check-links.mjs
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
