@@ -183,6 +183,9 @@ export function layout({ title, description, path, body, products, noindex = fal
 ${noindex ? '<meta name="robots" content="noindex">' : ""}
 ${url ? `<link rel="canonical" href="${esc(url)}">` : ""}
 <link rel="icon" href="${href("/favicon.svg")}" type="image/svg+xml">
+<link rel="icon" href="${href("/favicon-32.png")}" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="${href("/apple-touch-icon.png")}" sizes="180x180">
+<link rel="manifest" href="${href("/site.webmanifest")}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${esc(site.name)}">
 <meta property="og:title" content="${esc(full)}">

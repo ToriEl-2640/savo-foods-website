@@ -39,7 +39,22 @@ export async function build() {
     const target = path.join(dist, "images", name);
     if (!existsSync(target)) await writeFile(target, svg);
   }
-  await writeFile(path.join(dist, "favicon.svg"), art.logoMark());
+  await writeFile(path.join(dist, "favicon.svg"), art.appIcon());
+  await writeFile(
+    path.join(dist, "site.webmanifest"),
+    JSON.stringify({
+      name: site.name,
+      short_name: "Savo",
+      start_url: `${site.basePath}/`,
+      display: "browser",
+      background_color: "#fbf9f3",
+      theme_color: "#1d4636",
+      icons: [
+        { src: `${site.basePath}/icon-192.png`, sizes: "192x192", type: "image/png" },
+        { src: `${site.basePath}/icon-512.png`, sizes: "512x512", type: "image/png" }
+      ]
+    }, null, 2)
+  );
   await writeFile(path.join(dist, "logo-mark.svg"), art.logoMark());
   await writeFile(path.join(dist, "logo-mark-mono.svg"), art.logoMark({ bg: "#000", leaf: "#fff", accent: "#000" }));
 
