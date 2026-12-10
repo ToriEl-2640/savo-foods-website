@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700" role="img" aria-label="Concept illustration of the Savo Stone-Free Crayfish Powder pouch">
+<title>Concept illustration of the Savo Stone-Free Crayfish Powder pouch</title><rect width="600" height="700" fill="#efe6d0"/>
+<circle cx="300" cy="330" r="230" fill="#e2d5b4"/>
+<g transform="translate(130 120) scale(1.45)">
+  <ellipse cx="120" cy="352" rx="118" ry="14" fill="#000" opacity=".16"/>
+  <path d="M6 0H234L242 326Q242 342 226 342H14Q-2 342 -2 326Z" fill="#1d4636"/>
+  <path d="M6 0H234L236 40H4Z" fill="#000" opacity=".14"/>
+  <g stroke="#000" stroke-opacity=".18" stroke-width="2"><path d="M14 4V34"/><path d="M35 4V34"/><path d="M56 4V34"/><path d="M77 4V34"/><path d="M98 4V34"/><path d="M119 4V34"/><path d="M140 4V34"/><path d="M161 4V34"/><path d="M182 4V34"/><path d="M203 4V34"/><path d="M224 4V34"/></g>
+  <path d="M0 56Q120 72 240 56" stroke="#c4a24c" stroke-width="3" fill="none"/>
+  <rect x="26" y="96" width="188" height="170" rx="14" fill="#f6efe0"/>
+  <g transform="translate(120 128)">
+    <circle r="17" fill="#1d4636"/>
+    <path d="M0 11C-7 7 -7 -4 0 -9C7 -4 7 7 0 11Z" fill="#f6efe0"/>
+    <path d="M-8 14Q0 20 8 14" stroke="#c4a24c" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="120" y="182" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" fill="#1d4636" letter-spacing="2">Savo</text>
+  <text x="120" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="4" fill="#5b3f2a">FOODS</text>
+  <line x1="60" y1="214" x2="180" y2="214" stroke="#c4a24c" stroke-width="1.5"/>
+  <text x="120" y="234" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#1d4636">Stone-Free</text>
+  <text x="120" y="252" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#1d4636">Crayfish Powder</text>
+  <text x="120" y="304" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="3" fill="#c4a24c">CONCEPT PACK</text>
+</g></svg>
