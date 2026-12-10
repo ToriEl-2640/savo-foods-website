@@ -50,8 +50,8 @@ export async function build() {
       background_color: "#fbf9f3",
       theme_color: "#1d4636",
       icons: [
-        { src: `${site.basePath}/icon-192.png`, sizes: "192x192", type: "image/png" },
-        { src: `${site.basePath}/icon-512.png`, sizes: "512x512", type: "image/png" }
+        { src: `${site.basePath}/icon-192.png?v=2`, sizes: "192x192", type: "image/png" },
+        { src: `${site.basePath}/icon-512.png?v=2`, sizes: "512x512", type: "image/png" }
       ]
     }, null, 2)
   );
