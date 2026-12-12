@@ -49,11 +49,16 @@ export const icon = (name, cls = "") =>
   `<svg class="icon ${cls}" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${P[name] || ""}</svg>`;
 
 /* ---------- logo ---------- */
-export const logo = (cls = "") => `
+// Wordmark: leaves above "Savo", "Foods" beneath, gold swoosh. Colours follow --logo-ink.
+let logoId = 0;
+export const logo = (cls = "") => {
+  const id = `sl${++logoId}`;
+  return `
 <span class="logo ${cls}">
-  <svg class="logo-mark" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="24" fill="var(--mark-bg,#1d4636)"/><path d="M24 34C14 28 14 15 24 9C34 15 34 28 24 34Z" fill="var(--mark-leaf,#f6efe0)"/><path d="M24 14V30" stroke="var(--mark-bg,#1d4636)" stroke-width="1.6" stroke-linecap="round"/><path d="M13 38Q24 46 35 38" stroke="var(--mark-accent,#c4a24c)" stroke-width="2.400" fill="none" stroke-linecap="round"/></svg>
-  <span class="logo-word"><span class="logo-name">Savo</span><span class="logo-sub">Foods</span></span>
+  <svg class="logo-svg" viewBox="0 0 230 140" width="104" height="63" aria-hidden="true" focusable="false"><defs><linearGradient id="${id}g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2e8b1f"/><stop offset="1" stop-color="#8fd13a"/></linearGradient><linearGradient id="${id}o" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd23f"/><stop offset="1" stop-color="#f29a14"/></linearGradient></defs><g transform="translate(118 50)"><path d="M0 0C-24 -2 -38 -18 -40 -38C-18 -36 -4 -22 0 0Z" fill="url(#${id}g)"/><path d="M0 0Q-18 -14 -36 -34" stroke="#14532d" stroke-opacity=".45" stroke-width="1.600" fill="none"/><path d="M2 0C-6 -22 2 -44 26 -56C34 -30 24 -10 2 0Z" fill="url(#${id}g)"/><path d="M2 0Q10 -26 24 -50" stroke="#14532d" stroke-opacity=".45" stroke-width="1.600" fill="none"/><path d="M6 -2C18 -22 36 -30 58 -28C48 -10 28 -2 6 -2Z" fill="url(#${id}o)"/></g><text x="112" y="98" text-anchor="middle" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-weight="700" font-size="64" letter-spacing="-1" fill="var(--logo-ink,#14532d)">Savo</text><text x="134" y="127" text-anchor="middle" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-weight="700" font-size="32" fill="var(--logo-ink,#14532d)">Foods</text><path d="M28 138C80 122 152 122 208 131C152 127 86 130 28 138Z" fill="url(#${id}o)"/></svg>
+  <span class="sr-only">Savo Foods</span>
 </span>`;
+};
 
 /* ---------- small building blocks ---------- */
 export const btn = (label, path, variant = "primary", extra = "") =>
@@ -196,7 +201,7 @@ ${url ? `<meta property="og:url" content="${esc(url)}">` : ""}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="${href("/styles.css")}">
+<link rel="stylesheet" href="${href("/styles.css")}?v=2">
 <script>document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
 </head>

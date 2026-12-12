@@ -56,11 +56,10 @@ ul, ol { padding: 0; margin: 0; list-style: none; }
 
 /* Logo */
 .logo { display: inline-flex; align-items: center; gap: .65rem; color: var(--green-dark); }
-.logo-word { display: flex; flex-direction: column; line-height: 1; }
-.logo-name { font-family: var(--serif); font-weight: 700; font-size: 1.65rem; letter-spacing: .01em; }
-.logo-sub { font-size: .62rem; letter-spacing: .38em; text-transform: uppercase; font-weight: 600; color: var(--gold-text); margin-top: .2rem; padding-left: .1em; }
-.logo-light { --mark-bg: var(--cream); --mark-leaf: var(--green); --mark-accent: var(--gold); color: var(--cream); }
-.logo-light .logo-sub { color: var(--gold-light); }
+.logo-svg { width: 104px; height: auto; }
+.logo-light { --logo-ink: var(--cream); color: var(--cream); }
+.logo-light .logo-svg { width: 140px; }
+@media (max-width: 560px) { .site-header .logo-svg { width: 92px; } }
 
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: rgba(251, 249, 243, .94); backdrop-filter: blur(10px); border-bottom: 1px solid transparent; transition: border-color .25s, box-shadow .25s; }
