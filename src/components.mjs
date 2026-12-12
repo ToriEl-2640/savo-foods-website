@@ -11,7 +11,7 @@ export const rich = (text) =>
   esc(text).replace(/\[([^\]]+)\]/g, '<span class="ph" title="Editable placeholder: replace in the config files">[$1]</span>');
 
 export const img = (key, alt, { w, h, cls = "", eager = false } = {}) =>
-  `<img src="${href(site.images[key])}" alt="${esc(alt)}"${w ? ` width="${w}" height="${h}"` : ""}${cls ? ` class="${cls}"` : ""} ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+  `<img src="${href(site.images[key])}?v=2" alt="${esc(alt)}"${w ? ` width="${w}" height="${h}"` : ""}${cls ? ` class="${cls}"` : ""} ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 
 /* ---------- icons (24px, stroke) ---------- */
 const P = {

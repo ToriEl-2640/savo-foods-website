@@ -20,6 +20,12 @@ function rng(seed) {
   return () => ((s = (s * 16807) % 2147483647) - 1) / 2147483646;
 }
 
+/** Savo Foods wordmark (leaves, "Savo", "Foods", gold swoosh) in a 230x140 box. Matches the site logo. */
+let wmId = 0;
+export function wordmark(ink = "#14532d", id = "wm") {
+  return `<defs><linearGradient id="${id}g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2e8b1f"/><stop offset="1" stop-color="#8fd13a"/></linearGradient><linearGradient id="${id}o" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd23f"/><stop offset="1" stop-color="#f29a14"/></linearGradient></defs><g transform="translate(118 50)"><path d="M0 0C-24 -2 -38 -18 -40 -38C-18 -36 -4 -22 0 0Z" fill="url(#${id}g)"/><path d="M0 0Q-18 -14 -36 -34" stroke="#14532d" stroke-opacity=".45" stroke-width="1.6" fill="none"/><path d="M2 0C-6 -22 2 -44 26 -56C34 -30 24 -10 2 0Z" fill="url(#${id}g)"/><path d="M2 0Q10 -26 24 -50" stroke="#14532d" stroke-opacity=".45" stroke-width="1.6" fill="none"/><path d="M6 -2C18 -22 36 -30 58 -28C48 -10 28 -2 6 -2Z" fill="url(#${id}o)"/></g><text x="112" y="98" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="64" letter-spacing="-1" fill="${ink}">Savo</text><text x="134" y="127" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="32" fill="${ink}">Foods</text><path d="M28 138C80 122 152 122 208 131C152 127 86 130 28 138Z" fill="url(#${id}o)"/>`;
+}
+
 export function pouch({ x = 0, y = 0, s = 1, body = C.green, accent = C.gold, sub = ["Stone-Free", "Crayfish Powder"], tag = "CONCEPT PACK" } = {}) {
   return `<g transform="translate(${x} ${y}) scale(${s})">
   <ellipse cx="120" cy="352" rx="118" ry="14" fill="#000" opacity=".16"/>
@@ -28,16 +34,9 @@ export function pouch({ x = 0, y = 0, s = 1, body = C.green, accent = C.gold, su
   <g stroke="#000" stroke-opacity=".18" stroke-width="2">${Array.from({ length: 11 }, (_, i) => `<path d="M${14 + i * 21} 4V34"/>`).join("")}</g>
   <path d="M0 56Q120 72 240 56" stroke="${accent}" stroke-width="3" fill="none"/>
   <rect x="26" y="96" width="188" height="170" rx="14" fill="${C.cream}"/>
-  <g transform="translate(120 128)">
-    <circle r="17" fill="${body}"/>
-    <path d="M0 11C-7 7 -7 -4 0 -9C7 -4 7 7 0 11Z" fill="${C.cream}"/>
-    <path d="M-8 14Q0 20 8 14" stroke="${accent}" stroke-width="2" fill="none" stroke-linecap="round"/>
-  </g>
-  <text x="120" y="182" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" fill="${body}" letter-spacing="2">Savo</text>
-  <text x="120" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="4" fill="${C.brown}">FOODS</text>
-  <line x1="60" y1="214" x2="180" y2="214" stroke="${accent}" stroke-width="1.5"/>
-  <text x="120" y="234" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="${body}">${sub[0]}</text>
-  <text x="120" y="252" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="${body}">${sub[1]}</text>
+  <g transform="translate(46 102) scale(.64)">${wordmark(body === C.green ? "#14532d" : body, `wm${++wmId}`)}</g>
+  <text x="120" y="226" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="${body}">${sub[0]}</text>
+  <text x="120" y="245" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="${body}">${sub[1]}</text>
   <text x="120" y="304" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="3" fill="${accent}">${tag}</text>
 </g>`;
 }
@@ -149,9 +148,9 @@ export function ogSvg() {
   const inner = `<rect width="1200" height="630" fill="${C.green}"/>
 <circle cx="980" cy="315" r="260" fill="${C.greenDark}"/>
 <g transform="translate(790 70) scale(1.4)">${pouch({ s: 1 })}</g>
-<text x="80" y="270" font-family="Georgia,serif" font-size="96" font-weight="700" fill="${C.cream}">Savo Foods</text>
-<text x="84" y="340" font-family="Georgia,serif" font-size="38" fill="${C.gold}">Good Food. Made Easier.</text>
-<text x="84" y="400" font-family="Arial,sans-serif" font-size="24" fill="${C.cream}" opacity=".8">A modern Nigerian food-processing brand</text>`;
+<g transform="translate(50 100) scale(1.35)">${wordmark(C.cream, "wmog")}</g>
+<text x="84" y="360" font-family="Georgia,serif" font-size="38" fill="${C.gold}">Good Food. Made Easier.</text>
+<text x="84" y="415" font-family="Arial,sans-serif" font-size="24" fill="${C.cream}" opacity=".8">A modern Nigerian food-processing brand</text>`;
   return svg(1200, 630, inner, "Savo Foods");
 }
 
