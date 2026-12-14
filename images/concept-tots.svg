@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" width="600" height="520" role="img" aria-label="Concept illustration of Crayfish for Tots packaging (not an available product)">
+<title>Concept illustration of Crayfish for Tots packaging (not an available product)</title><rect width="600" height="520" fill="#f1ead9"/><circle cx="300" cy="250" r="190" fill="#fff" opacity=".35"/>
+<g transform="translate(170 70) scale(1.15)">
+  <ellipse cx="120" cy="352" rx="118" ry="14" fill="#000" opacity=".16"/>
+  <path d="M6 0H234L242 326Q242 342 226 342H14Q-2 342 -2 326Z" fill="#3d6a5a"/>
+  <path d="M6 0H234L236 40H4Z" fill="#000" opacity=".14"/>
+  <g stroke="#000" stroke-opacity=".18" stroke-width="2"><path d="M14 4V34"/><path d="M35 4V34"/><path d="M56 4V34"/><path d="M77 4V34"/><path d="M98 4V34"/><path d="M119 4V34"/><path d="M140 4V34"/><path d="M161 4V34"/><path d="M182 4V34"/><path d="M203 4V34"/><path d="M224 4V34"/></g>
+  <path d="M0 56Q120 72 240 56" stroke="#d8b866" stroke-width="3" fill="none"/>
+  <rect x="26" y="96" width="188" height="170" rx="14" fill="#f6efe0"/>
+  <g transform="translate(46 102) scale(.64)"><defs><linearGradient id="wm4g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2e8b1f"/><stop offset="1" stop-color="#8fd13a"/></linearGradient><linearGradient id="wm4o" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd23f"/><stop offset="1" stop-color="#f29a14"/></linearGradient></defs><g transform="translate(118 50)"><path d="M0 0C-24 -2 -38 -18 -40 -38C-18 -36 -4 -22 0 0Z" fill="url(#wm4g)"/><path d="M0 0Q-18 -14 -36 -34" stroke="#14532d" stroke-opacity=".45" stroke-width="1.6" fill="none"/><path d="M2 0C-6 -22 2 -44 26 -56C34 -30 24 -10 2 0Z" fill="url(#wm4g)"/><path d="M2 0Q10 -26 24 -50" stroke="#14532d" stroke-opacity=".45" stroke-width="1.6" fill="none"/><path d="M6 -2C18 -22 36 -30 58 -28C48 -10 28 -2 6 -2Z" fill="url(#wm4o)"/></g><text x="112" y="98" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="64" letter-spacing="-1" fill="#3d6a5a">Savo</text><text x="134" y="127" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="32" fill="#3d6a5a">Foods</text><path d="M28 138C80 122 152 122 208 131C152 127 86 130 28 138Z" fill="url(#wm4o)"/></g>
+  <text x="120" y="226" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#3d6a5a">Crayfish</text>
+  <text x="120" y="245" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#3d6a5a">for Tots</text>
+  <text x="120" y="304" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="3" fill="#d8b866">PRODUCT CONCEPT</text>
+</g></svg>
