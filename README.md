@@ -36,10 +36,10 @@ scripts/art.mjs       Generates the placeholder illustrations and logo mark
 Run `npm run build`, then publish the `dist/` folder.
 
 - **Netlify / Cloudflare Pages / Vercel:** build command `npm run build`, publish directory `dist`.
-- **GitHub Pages:** publish `dist/`. For a project site at `user.github.io/repo`, set `basePath: "/repo"` in `config/site.js`.
+- **GitHub Pages:** `.github/workflows/deploy.yml` builds on every push to `main`, runs the link check and publishes `dist/` to the `gh-pages` branch (Settings > Pages > Deploy from a branch: `gh-pages`). It sets `BASE_PATH` to `/<repo-name>` automatically. For manual deploys, set `basePath: "/repo"` in `config/site.js` or export `BASE_PATH`.
 - **Any web host:** upload the contents of `dist/`.
 
-Before launch, set `url` in `config/site.js` (for example `"https://www.savofoods.com"`). This turns on canonical URLs, social-preview URLs and `sitemap.xml`.
+Before launch, set `url` in `config/site.js` (or the `SITE_URL` environment variable) (for example `"https://www.savofoods.com"`). This turns on canonical URLs, social-preview URLs and `sitemap.xml`.
 
 ## Updating content
 
